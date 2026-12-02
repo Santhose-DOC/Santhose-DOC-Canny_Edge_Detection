@@ -40,7 +40,14 @@ plt.show()
 The program displays two images side by side:
 
 1. **Original Image:** The input image converted to grayscale.
+
+<img width="242" height="344" alt="image" src="https://github.com/user-attachments/assets/cc4af0fc-0457-4fbb-9632-b523138bfd75" />
+
+
 2. **Detected Edges:** The edges identified by the Canny algorithm after Gaussian smoothing.
+
+<img width="252" height="332" alt="image" src="https://github.com/user-attachments/assets/3f3025b2-47cf-4c04-8e25-a101d6696b9c" />
+
 
 The exact output depends on the input image (`ex.png`).
 
