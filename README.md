@@ -21,7 +21,7 @@ To detect edges in a grayscale image using the Canny Edge Detection algorithm in
 import cv2
 import matplotlib.pyplot as plt
 
-img = cv2.imread(r"C:\Users\ADMIN\Downloads\ex.png", cv2.IMREAD_GRAYSCALE)
+img = cv2.imread("my.jpeg", cv2.IMREAD_GRAYSCALE)
 
 blurred = cv2.GaussianBlur(img, (5, 5), 0)
 
